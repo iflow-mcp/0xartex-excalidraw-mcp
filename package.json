@@ -1,11 +1,11 @@
 {
-  "name": "mcp-excalidraw-server",
+  "name": "@iflow-mcp/0xartex-excalidraw",
   "version": "2.0.0",
   "description": "Hosted MCP server for Excalidraw - create diagrams with AI and get shareable links",
   "main": "dist/index.js",
   "type": "module",
   "bin": {
-    "mcp-excalidraw-server": "dist/index.js"
+    "iflow-mcp_0xartex-excalidraw": "dist/index.js"
   },
   "scripts": {
     "start": "npm run build:server && node dist/index.js",
